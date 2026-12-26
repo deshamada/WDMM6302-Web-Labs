@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Workspace activity</title>
+<style>
+*{box-sizing:border-box}body{margin:0 auto;max-width:960px;padding:48px 20px;background:#f4f7f6;color:#152f38;font:16px/1.5 system-ui,sans-serif}
+small{color:#06685a;letter-spacing:.12em;font-weight:bold}h1{font-size:clamp(33px,5vw,49px);letter-spacing:-.05em;line-height:1.1;margin:12px 0}
+p{color:#536971}button{padding:12px 17px;border-radius:8px;font:inherit;cursor:pointer;border:0;background:#06675b;color:#fff;margin:8px 4px 8px 0}
+#failure{background:#1f3e50}button:disabled{opacity:.55}
+main{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:20px 0}
+section{padding:22px;border:1px solid #d2e1df;border-radius:10px;background:white}
+h2{margin:0;font-size:16px}strong{display:block;font-size:clamp(24px,4vw,33px);margin:14px 0}
+progress{width:100%;accent-color:#087d6d}output{font-size:15px;font-variant-numeric:tabular-nums}ol{padding-left:20px;line-height:1.9}
+#state{color:#056554;font-weight:600}
+@media(max-width:640px){main{grid-template-columns:1fr}section{padding:14px}}
+</style>
+<small>07 &nbsp; / &nbsp; REDIS STREAMS</small><h1>Workspace activity</h1>
+<p>A 30-desk workspace sends occupancy readings to two independent services. The alert threshold is 24 occupied desks.</p>
+<button id="normal">Run 200 readings</button>
+<button id="failure">Stop alerts at #41</button>
+<main>
+<section id="seats"><h2>Desk availability</h2><strong>Waiting</strong><progress value="0" max="200"></progress><output>0 received</output></section>
+<section id="alerts"><h2>Occupancy alerts</h2><strong>Waiting</strong><progress value="0" max="200"></progress><output>0 received</output></section>
+</main>
+<div id="state" role="status">Ready</div>
+<p id="numbers"></p>
+<h2>Run history</h2><ol></ol><pre id="report" hidden></pre>
+<script src="/assets/dashboard.js"></script></html>
