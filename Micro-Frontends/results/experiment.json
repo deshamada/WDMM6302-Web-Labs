@@ -1,0 +1,63 @@
+{
+  "chromium": "158.0.8127.0",
+  "summary": [
+    {
+      "mode": "mfe",
+      "n": 30,
+      "files": 3,
+      "bytes": 3930,
+      "mean_ready": 41.477,
+      "median_ready": 36.75,
+      "p95_ready": 66.3,
+      "median_load": 28.1,
+      "median_modules": 9.55
+    },
+    {
+      "mode": "monolith",
+      "n": 30,
+      "files": 1,
+      "bytes": 3932,
+      "mean_ready": 38.41,
+      "median_ready": 35.1,
+      "p95_ready": 64,
+      "median_load": 27.0,
+      "median_modules": 8.7
+    }
+  ],
+  "isolation": {
+    "mfe_cart_stopped": {
+      "mode": "mfe",
+      "ready_ms": 38,
+      "component_loading_ms": 6,
+      "resource_count": 3,
+      "component_decoded_bytes": 2091,
+      "page_load_ms": 32.899999999965075,
+      "failed": [
+        "cart"
+      ]
+    },
+    "monolith_cart_stopped": {
+      "trial": 0,
+      "mode": "monolith",
+      "ready_ms": 41.5,
+      "page_load_ms": 33.3,
+      "module_ms": 9.4,
+      "files": 1,
+      "bytes": 3932
+    },
+    "mfe_cart_restarted": {
+      "trial": 0,
+      "mode": "mfe",
+      "ready_ms": 53.7,
+      "page_load_ms": 25.5,
+      "module_ms": 29.9,
+      "files": 3,
+      "bytes": 3930
+    }
+  },
+  "cart_totals_OMR": [
+    12,
+    32,
+    0
+  ]
+}

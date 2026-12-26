@@ -1,0 +1,3 @@
+mode,n,files,bytes,mean_ready,median_ready,p95_ready,median_load,median_modules
+mfe,30,3,3930,41.477,36.75,66.3,28.1,9.55
+monolith,30,1,3932,38.41,35.1,64,27.0,8.7

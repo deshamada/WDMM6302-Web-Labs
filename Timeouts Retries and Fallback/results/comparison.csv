@@ -1,0 +1,5 @@
+mode,online,logical,fresh,cached,failed,attempts,mean_ms,max_ms
+plain,True,20,16,0,4,20,92.35,903.9
+safe,True,20,19,1,0,28,61.16,346.2
+plain,False,20,0,0,20,20,1.97,12.4
+safe,False,20,0,20,0,80,290.15,295.5

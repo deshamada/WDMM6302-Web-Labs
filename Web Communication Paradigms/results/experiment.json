@@ -1,0 +1,66 @@
+{
+  "configuration": {
+    "events": 60,
+    "event_interval_s": 1.0,
+    "poll_interval_s": 2.0,
+    "first_poll_offset_s": 1.0,
+    "source_delay_s": 0.5,
+    "elapsed_s": 61.007,
+    "python": "3.12.16",
+    "aiohttp": "3.14.5",
+    "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+    "clock": "Server and clients on same host, epoch ms",
+    "measurement": "Actual bidirectional application/TCP-stream bytes via forwarding proxy, excluding TCP/IP headers, TLS and control/static traffic.",
+    "client": "aiohttp protocol clients. Browser dashboard is a separate demonstration."
+  },
+  "results": [
+    {
+      "method": "REST Polling",
+      "source_events": 60,
+      "received_unique": 31,
+      "missed": 29,
+      "avg_latency_ms": 427.444,
+      "p95_latency_ms": 496.464,
+      "max_latency_ms": 1343.18,
+      "http_requests_or_upgrade": 31,
+      "tcp_connections": 1,
+      "client_to_server_bytes": 4216,
+      "server_to_client_bytes": 7639,
+      "total_protocol_bytes": 11855,
+      "json_payload_bytes": 1935,
+      "bytes_per_received_update": 382.42
+    },
+    {
+      "method": "SSE",
+      "source_events": 60,
+      "received_unique": 60,
+      "missed": 0,
+      "avg_latency_ms": 1.004,
+      "p95_latency_ms": 4.93,
+      "max_latency_ms": 6.3,
+      "http_requests_or_upgrade": 1,
+      "tcp_connections": 1,
+      "client_to_server_bytes": 132,
+      "server_to_client_bytes": 5223,
+      "total_protocol_bytes": 5355,
+      "json_payload_bytes": 3752,
+      "bytes_per_received_update": 89.25
+    },
+    {
+      "method": "WebSocket",
+      "source_events": 60,
+      "received_unique": 60,
+      "missed": 0,
+      "avg_latency_ms": 1.131,
+      "p95_latency_ms": 5.491,
+      "max_latency_ms": 7.243,
+      "http_requests_or_upgrade": 1,
+      "tcp_connections": 1,
+      "client_to_server_bytes": 249,
+      "server_to_client_bytes": 4078,
+      "total_protocol_bytes": 4327,
+      "json_payload_bytes": 3752,
+      "bytes_per_received_update": 72.12
+    }
+  ]
+}

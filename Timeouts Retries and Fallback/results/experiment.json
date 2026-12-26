@@ -1,0 +1,56 @@
+{
+  "chromium": "158.0.8127.0",
+  "offline": "DevTools Network.emulateNetworkConditions",
+  "timeout_ms": 300,
+  "retry_waits_ms": [
+    40,
+    80,
+    160
+  ],
+  "summary": [
+    {
+      "mode": "plain",
+      "online": true,
+      "logical": 20,
+      "fresh": 16,
+      "cached": 0,
+      "failed": 4,
+      "attempts": 20,
+      "mean_ms": 92.35,
+      "max_ms": 903.9
+    },
+    {
+      "mode": "safe",
+      "online": true,
+      "logical": 20,
+      "fresh": 19,
+      "cached": 1,
+      "failed": 0,
+      "attempts": 28,
+      "mean_ms": 61.16,
+      "max_ms": 346.2
+    },
+    {
+      "mode": "plain",
+      "online": false,
+      "logical": 20,
+      "fresh": 0,
+      "cached": 0,
+      "failed": 20,
+      "attempts": 20,
+      "mean_ms": 1.97,
+      "max_ms": 12.4
+    },
+    {
+      "mode": "safe",
+      "online": false,
+      "logical": 20,
+      "fresh": 0,
+      "cached": 20,
+      "failed": 0,
+      "attempts": 80,
+      "mean_ms": 290.15,
+      "max_ms": 295.5
+    }
+  ]
+}

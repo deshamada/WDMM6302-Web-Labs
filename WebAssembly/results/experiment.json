@@ -1,0 +1,49 @@
+{
+  "chromium": "158.0.8127.0",
+  "units": "ms/frame",
+  "batches": 21,
+  "check": "Complete. All three Wasm paths matched JavaScript pixel for pixel.",
+  "tail_test_pixels": 101,
+  "medians": [
+    {
+      "width": 128,
+      "height": 72,
+      "js": 0.035632183908045977,
+      "scalar": 0.023218390804544176,
+      "simd": 0.005057471264528389,
+      "roundtrip": 0.006436781609302451
+    },
+    {
+      "width": 320,
+      "height": 180,
+      "js": 0.22142857142857142,
+      "scalar": 0.15714285714285714,
+      "simd": 0.02857142857142857,
+      "roundtrip": 0.04285714285714286
+    },
+    {
+      "width": 640,
+      "height": 360,
+      "js": 0.8666666666653732,
+      "scalar": 0.5444444444470314,
+      "simd": 0.11666666666537316,
+      "roundtrip": 0.1777777777816583
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "js": 8.7,
+      "scalar": 2.15999999998603,
+      "simd": 0.4,
+      "roundtrip": 0.8600000000093132
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "js": 16.766666666643385,
+      "scalar": 4.233333333356616,
+      "simd": 0.899999999984478,
+      "roundtrip": 2.5333333333255723
+    }
+  ]
+}

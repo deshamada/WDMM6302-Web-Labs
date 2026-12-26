@@ -1,0 +1,64 @@
+{
+  "chromium": "158.0.8127.0",
+  "summary": [
+    {
+      "case": "normal",
+      "inputs": 200,
+      "outputs": 400,
+      "pairs": 200,
+      "seconds": 2.3468994140625,
+      "pairs_per_sec": 85.21882054322838,
+      "mean_ms": 3.22715576171875,
+      "median_ms": 2.307861328125,
+      "p95_ms": 5.12451171875,
+      "max_ms": 40.020263671875,
+      "seq41_ms": 2.22314453125
+    },
+    {
+      "case": "failure",
+      "inputs": 120,
+      "outputs": 240,
+      "pairs": 120,
+      "seconds": 1.715186279296875,
+      "pairs_per_sec": 69.96324623655042,
+      "mean_ms": 484.8627197265625,
+      "median_ms": 511.6842041015625,
+      "p95_ms": 1080.629150390625,
+      "max_ms": 1161.419189453125,
+      "seq41_ms": 1161.419189453125
+    }
+  ],
+  "normal": {
+    "kind": "done",
+    "events": 200,
+    "failure": false,
+    "pause_ms": 10,
+    "redis": "6.2.14",
+    "input_length": 200,
+    "outputs": 400,
+    "pending_end": {
+      "seats": 0,
+      "alerts": 0
+    }
+  },
+  "failure": {
+    "kind": "done",
+    "events": 120,
+    "failure": true,
+    "pause_ms": 10,
+    "redis": "6.2.14",
+    "held_stream_id": "1798308020622-0",
+    "pending_at_stop": 1,
+    "before_restart": {
+      "seats": 120,
+      "alerts": 40
+    },
+    "pending_before_restart": 1,
+    "input_length": 120,
+    "outputs": 240,
+    "pending_end": {
+      "seats": 0,
+      "alerts": 0
+    }
+  }
+}

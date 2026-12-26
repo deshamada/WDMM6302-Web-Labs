@@ -1,0 +1,81 @@
+online,mode,id,kind,attempts,history,shown,free,ms
+True,plain,1,fresh,1,200,1,10,6.3
+True,plain,2,fresh,1,200,2,17,3.4
+True,plain,3,failed,1,HTTP 503,,,1.4
+True,plain,4,fresh,1,200,4,0,2.4
+True,plain,5,fresh,1,200,5,7,1.8
+True,plain,6,fresh,1,200,6,14,903.9
+True,plain,7,fresh,1,200,7,21,2
+True,plain,8,fresh,1,200,8,28,2.4
+True,plain,9,fresh,1,200,9,4,1.9
+True,plain,10,failed,1,HTTP 503,,,1.1
+True,plain,11,fresh,1,200,11,18,1.4
+True,plain,12,fresh,1,200,12,25,1.1
+True,plain,13,fresh,1,200,13,1,1.3
+True,plain,14,fresh,1,200,14,8,903.4
+True,plain,15,fresh,1,200,15,15,4.1
+True,plain,16,fresh,1,200,16,22,2.4
+True,plain,17,failed,1,HTTP 503,,,2
+True,plain,18,fresh,1,200,18,5,2.2
+True,plain,19,failed,1,HTTP 503,,,1.3
+True,plain,20,fresh,1,200,20,19,1.2
+True,safe,1,fresh,1,200,1,10,8.6
+True,safe,2,fresh,1,200,2,17,5.7
+True,safe,3,fresh,2,HTTP 503 → 200,3,24,48.5
+True,safe,4,fresh,1,200,4,0,3.4
+True,safe,5,fresh,1,200,5,7,8
+True,safe,6,fresh,2,timeout → 200,6,14,346.2
+True,safe,7,fresh,1,200,7,21,3.1
+True,safe,8,fresh,1,200,8,28,4.6
+True,safe,9,fresh,1,200,9,4,3.2
+True,safe,10,fresh,2,HTTP 503 → 200,10,11,51.4
+True,safe,11,fresh,1,200,11,18,5.2
+True,safe,12,fresh,1,200,12,25,5.7
+True,safe,13,fresh,1,200,13,1,5
+True,safe,14,fresh,2,timeout → 200,14,8,344.4
+True,safe,15,fresh,1,200,15,15,2.7
+True,safe,16,fresh,1,200,16,22,2.1
+True,safe,17,fresh,2,HTTP 503 → 200,17,29,56.3
+True,safe,18,fresh,1,200,18,5,5.8
+True,safe,19,cached,4,HTTP 503 → HTTP 503 → HTTP 503 → HTTP 503,18,5,298.2
+True,safe,20,fresh,1,200,20,19,15.1
+False,plain,1,failed,1,network,,,12.4
+False,plain,2,failed,1,network,,,2.1
+False,plain,3,failed,1,network,,,0.9
+False,plain,4,failed,1,network,,,1.1
+False,plain,5,failed,1,network,,,1.7
+False,plain,6,failed,1,network,,,1.5
+False,plain,7,failed,1,network,,,0.6
+False,plain,8,failed,1,network,,,1
+False,plain,9,failed,1,network,,,1.1
+False,plain,10,failed,1,network,,,0.9
+False,plain,11,failed,1,network,,,1
+False,plain,12,failed,1,network,,,0.7
+False,plain,13,failed,1,network,,,4.5
+False,plain,14,failed,1,network,,,1.5
+False,plain,15,failed,1,network,,,3.8
+False,plain,16,failed,1,network,,,1
+False,plain,17,failed,1,network,,,0.8
+False,plain,18,failed,1,network,,,0.7
+False,plain,19,failed,1,network,,,0.8
+False,plain,20,failed,1,network,,,1.3
+False,safe,1,cached,4,network → network → network → network,20,19,295.5
+False,safe,2,cached,4,network → network → network → network,20,19,289.9
+False,safe,3,cached,4,network → network → network → network,20,19,292.4
+False,safe,4,cached,4,network → network → network → network,20,19,288.6
+False,safe,5,cached,4,network → network → network → network,20,19,294.2
+False,safe,6,cached,4,network → network → network → network,20,19,289.6
+False,safe,7,cached,4,network → network → network → network,20,19,289.4
+False,safe,8,cached,4,network → network → network → network,20,19,287
+False,safe,9,cached,4,network → network → network → network,20,19,291.1
+False,safe,10,cached,4,network → network → network → network,20,19,289.1
+False,safe,11,cached,4,network → network → network → network,20,19,290.9
+False,safe,12,cached,4,network → network → network → network,20,19,287.7
+False,safe,13,cached,4,network → network → network → network,20,19,292.2
+False,safe,14,cached,4,network → network → network → network,20,19,295
+False,safe,15,cached,4,network → network → network → network,20,19,289.4
+False,safe,16,cached,4,network → network → network → network,20,19,287.9
+False,safe,17,cached,4,network → network → network → network,20,19,288.1
+False,safe,18,cached,4,network → network → network → network,20,19,286.1
+False,safe,19,cached,4,network → network → network → network,20,19,289.6
+False,safe,20,cached,4,network → network → network → network,20,19,289.3
