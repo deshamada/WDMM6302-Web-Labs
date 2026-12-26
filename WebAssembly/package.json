@@ -1,0 +1,9 @@
+{
+  "name": "frame-grayscale",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "build": "asc gray.ts -O3 --runtime stub --noAssert --enable simd --initialMemory 1 -o public/gray.wasm"
+  },
+  "devDependencies": { "assemblyscript": "0.28.21" }
+}
