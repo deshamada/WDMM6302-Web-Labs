@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Desk monitor | Integrated experiment</title>
+<style>
+*{box-sizing:border-box}body{background:#f3f6f5;color:#17343e;font:16px/1.6 system-ui;max-width:965px;padding:36px 24px;margin:auto}
+small{font-weight:700;letter-spacing:.14em;color:#006a5e}h1{font-size:clamp(32px,5vw,47px);letter-spacing:-.045em;line-height:1.1;margin:10px 0}
+p{color:#496570}button{border:0;cursor:pointer;font:inherit;background:#006859;color:#fff;padding:10px 16px;margin:5px 6px 10px 0;border-radius:7px}
+#failure{background:#16394b}button:disabled{opacity:.55}main{display:grid;grid-template-columns:1.25fr 1fr;gap:16px;margin-top:14px}
+section{background:white;padding:20px;border-radius:12px;border:1px solid #d7e5e2}
+h2{font:600 18px system-ui;margin:0 0 8px}#status{font-weight:600}ul{margin:0;padding-left:18px;font-size:14px;color:#45646c}li{margin-top:6px}
+#stats{font-size:15px;font-variant-numeric:tabular-nums}#stale{color:#90511d}#sample{max-width:180px;display:block;margin-top:6px}
+@media(max-width:730px){main{grid-template-columns:1fr}}
+</style>
+<small>WORKSPACE &nbsp; / &nbsp; LIVE DESK MONITOR</small>
+<h1>Who's using the space?</h1>
+<p>Thirty desks. Live availability and alerts use every reading. The seat map refreshes every ten readings.</p>
+<button id="normal" disabled>Normal run</button>
+<button id="failure" disabled>Interrupt the alerts service</button>
+<main>
+<section><desk-seats></desk-seats><desk-alerts></desk-alerts><desk-floor></desk-floor></section>
+<section><h2 id="status">Loading the components…</h2><div id="stats"></div><ul></ul>
+<div id="stale"></div><canvas id="sample" width="360" height="244" hidden></canvas></section>
+</main>
+<pre id="evidence" hidden></pre>
+<script type="module" src="shell.js"></script></html>
