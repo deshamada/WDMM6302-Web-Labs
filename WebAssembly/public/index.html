@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Grayscale • Frame lab</title>
+<style>
+*{box-sizing:border-box}body{max-width:1040px;margin:0 auto;padding:38px 22px;font:16px/1.55 system-ui,sans-serif;color:#142d39;background:#f4f7f6}
+h1{font-size:clamp(32px,5vw,49px);line-height:1.15;letter-spacing:-.045em;margin:8px 0 14px}
+small{color:#136c61;font-weight:700;letter-spacing:.11em}p{color:#506674;margin:8px 0 20px}
+section{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin:20px 0}
+figure{margin:0}canvas{display:block;width:100%;height:auto;border-radius:10px;background:white}
+figcaption{margin-top:5px;font-size:14px}button,label{display:inline-block;border:none;font:inherit;border-radius:8px;padding:9px 15px;cursor:pointer}
+button{color:white;background:#08685d}button:disabled{opacity:.6}label{background:#dcebe7;margin-right:6px}
+.result{overflow:auto}table{border-collapse:collapse;width:100%;font-size:14px;background:white;font-variant-numeric:tabular-nums}
+th,td{white-space:nowrap;text-align:right;padding:12px;border-bottom:1px solid #d0dddf}th:first-child,td:first-child{text-align:left}th{background:#183844;color:white}
+#status{margin:16px 0;font-size:15px}#report{display:none}
+@media(max-width:600px){section{gap:8px}button,label{font-size:14px}}
+</style>
+<main><small>06 &nbsp; / &nbsp; WEBASSEMBLY</small><h1>How fast is a grayscale filter?</h1>
+<p>Compare the same image in JavaScript and WebAssembly. Files stay in your browser.</p>
+<label for="file" tabindex="0">Choose an image</label><input type="file" id="file" accept="image/*" hidden>
+<button id="run" disabled>Run benchmark</button>
+<section><figure><canvas id="before" width="640" height="360"></canvas><figcaption>Original RGBA</figcaption></figure>
+<figure><canvas id="after" width="640" height="360"></canvas><figcaption>Wasm output · alpha preserved</figcaption></figure></section>
+<div role="status" id="status">Loading the filter…</div>
+<div class="result"><table><thead><tr><th>Frame size</th><th>JS</th><th>Wasm scalar</th><th>Wasm SIMD</th><th>SIMD + copies</th></tr></thead><tbody></tbody></table></div>
+<p>Median milliseconds per frame from 21 timed batches. The last column includes copying the image in and out.</p>
+<pre id="report"></pre></main><script type="module" src="app.js"></script>
+</html>
