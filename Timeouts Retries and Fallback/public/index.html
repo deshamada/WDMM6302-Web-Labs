@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Last known availability</title>
+<style>
+*{box-sizing:border-box}body{margin:0 auto;padding:42px 22px;max-width:970px;font:16px/1.55 system-ui;color:#163342;background:#f4f7f6}h1{font-size:clamp(32px,5vw,48px);letter-spacing:-.045em;line-height:1.15;margin:12px 0}
+small{font-weight:700;letter-spacing:.1em;color:#07645b}p{color:#4b6371}
+button{font:inherit;font-weight:550;cursor:pointer;color:white;border:0;background:#14695e;border-radius:7px;padding:10px 14px;margin:4px 3px 4px 0}
+button:disabled{opacity:.55}#plain{background:#203f51}#manual{color:#153a43;background:#d6e5e5}
+section{background:white;border-left:5px solid #257f75;padding:16px 20px;margin:20px 0}
+section[data-mode="cached"]{border-color:#cc7f11}section[data-mode="failed"]{border-color:#b63c31}
+strong{display:block;font-size:23px}#guide{font-size:14px}article{overflow:auto}table{width:100%;border-collapse:collapse;background:white;font-size:14px}
+td,th{padding:9px 13px;text-align:left;border-bottom:1px solid #d4e2e0;white-space:nowrap}th{color:white;background:#193b4c}
+tr[data-mode="cached"]{background:#fff1d9}tr[data-mode="failed"]{background:#ffe6e0}
+</style>
+<main><small>08 &nbsp; / &nbsp; CLIENT RELIABILITY</small>
+<h1>Are there desks available?</h1><p>The same 20 requests run in each test. Four return an error on the first attempt and two respond late.</p>
+<button id="plain">20 without protection</button>
+<button id="safe">20 with protection</button>
+<button id="manual">Try a random reading</button>
+<section><strong id="value">No reading yet</strong><span id="note">A cached result is always labelled.</span></section>
+<div id="summary" role="status">Choose a test</div>
+<p id="guide">To test a connection loss, finish a protected run, select Offline in DevTools → Network and run again without reloading this tab.</p>
+<article><table><thead><tr><th>ID</th><th>Attempt history</th><th>Result</th><th>Reading shown</th><th>Time, ms</th></tr></thead><tbody></tbody></table></article>
+<pre id="report" hidden></pre></main><script src="/assets/client.js"></script></html>
